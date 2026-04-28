@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — PDFly</title>
+<meta name="description" content="Get in touch with the PDFly team. We're here to help with any questions, feedback or bug reports.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <svg class="nav-logo-icon" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#7C3AED"/><rect x="7" y="5" width="12" height="16" rx="2" fill="white" opacity="0.15"/><rect x="9" y="7" width="12" height="16" rx="2" fill="white" opacity="0.25"/><rect x="11" y="9" width="12" height="16" rx="2" fill="white"/><path d="M14 15h6M14 18h4M14 21h2.5" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round"/><path d="M19 9v4h4" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="nav-logo-name">PDF<em>ly</em></span>
+  </a>
+  <button class="hamburger" id="menuBtn" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-center">
+    <a href="index.html#tools">Tools</a><a href="index.html#how">How it works</a><a href="index.html#faq">FAQ</a>
+    <a href="contact.html" class="active">Contact</a><a href="about.html">About</a>
+  </div>
+  <div class="nav-right">
+    <span class="nav-delete-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Files auto-deleted</span>
+    <button class="nav-btn-dark" id="darkBtn" onclick="toggleDark()"></button>
+    <a href="index.html#tools" class="nav-cta">Try Free →</a>
+  </div>
+</nav>
+<div class="drawer-overlay" id="navOverlay" onclick="toggleMenu()"></div>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-hdr"><span class="nav-logo-name">PDF<em style="color:var(--brand)">ly</em></span></div>
+  <div class="mobile-nav-sep">All Tools</div>
+  <a href="merge-pdf.html" onclick="toggleMenu()">📎 Merge PDF</a><a href="split-pdf.html" onclick="toggleMenu()">✂️ Split PDF</a><a href="compress-pdf.html" onclick="toggleMenu()">🗜️ Compress PDF</a><a href="rotate-pdf.html" onclick="toggleMenu()">🔄 Rotate PDF</a><a href="watermark-pdf.html" onclick="toggleMenu()">🔏 Watermark PDF</a><a href="pdf-to-word.html" onclick="toggleMenu()">📝 PDF to Word</a><a href="pdf-to-excel.html" onclick="toggleMenu()">📊 PDF to Excel</a><a href="pdf-to-jpg.html" onclick="toggleMenu()">🖼️ PDF to JPG</a><a href="jpg-to-pdf.html" onclick="toggleMenu()">📥 Image to PDF</a><a href="unlock-pdf.html" onclick="toggleMenu()">🔓 Unlock PDF</a><a href="pdf-preview.html" onclick="toggleMenu()">👁️ PDF Preview</a>
+  <div class="mobile-nav-sep">Pages</div>
+  <a href="contact.html" onclick="toggleMenu()">✉️ Contact</a><a href="about.html" onclick="toggleMenu()">ℹ️ About</a>
+  <a href="index.html#tools" onclick="toggleMenu()" class="mobile-nav-cta">All Tools →</a>
+</div>
+
+<div class="tool-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span>Contact</div>
+  <h1 class="anim-up">✉️ Contact Us</h1>
+  <p class="lead anim-up-1">Have a question, found a bug, or want to share feedback? We'd love to hear from you. We typically respond within 24 hours.</p>
+</div>
+
+<div class="tool-main">
+  <div class="contact-grid">
+    <!-- Left: Info -->
+    <div class="contact-info-card anim-up-2">
+      <div class="contact-info-item">
+        <div class="ci-icon">✉️</div>
+        <div><div class="ci-label">Email</div><div class="ci-val">hello@pdfly.app</div><div class="ci-sub">For general queries & feedback</div></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="ci-icon">🐛</div>
+        <div><div class="ci-label">Bug Reports</div><div class="ci-val">bugs@pdfly.app</div><div class="ci-sub">Help us improve PDFly</div></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="ci-icon">⏱️</div>
+        <div><div class="ci-label">Response Time</div><div class="ci-val">Within 24 hours</div><div class="ci-sub">Monday – Saturday</div></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="ci-icon">🌍</div>
+        <div><div class="ci-label">Languages</div><div class="ci-val">English & Urdu</div><div class="ci-sub">ہم اردو میں بھی مدد کر سکتے ہیں</div></div>
+      </div>
+      <div style="margin-top:1.5rem;padding:1.25rem;background:var(--brand-bg);border:1px solid var(--brand-border);border-radius:var(--radius);font-size:13.5px;color:var(--ink3);line-height:1.7">
+        <strong style="color:var(--brand);display:block;margin-bottom:.4rem">🔒 Privacy note</strong>
+        We never share your contact details with third parties. Your messages are only read by our team.
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="contact-form-card anim-up-3">
+      <h3 style="font-family:var(--font-serif);font-size:20px;font-weight:800;color:var(--ink);margin-bottom:1.5rem">Send us a message</h3>
+      <div class="cf-row">
+        <div>
+          <label class="cf-label">First Name</label>
+          <input type="text" class="cf-input" id="cf-fname" placeholder="Ahmed">
+        </div>
+        <div>
+          <label class="cf-label">Last Name</label>
+          <input type="text" class="cf-input" id="cf-lname" placeholder="Khan">
+        </div>
+      </div>
+      <div class="cf-field">
+        <label class="cf-label">Email Address</label>
+        <input type="email" class="cf-input" id="cf-email" placeholder="you@example.com">
+      </div>
+      <div class="cf-field">
+        <label class="cf-label">Subject</label>
+        <select class="cf-select" id="cf-subject">
+          <option value="">Select a topic…</option>
+          <option>General Question</option>
+          <option>Bug Report</option>
+          <option>Feature Request</option>
+          <option>Conversion Issue</option>
+          <option>Business / Partnership</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="cf-field">
+        <label class="cf-label">Message</label>
+        <textarea class="cf-textarea" id="cf-message" placeholder="Describe your issue or question in detail…"></textarea>
+      </div>
+      <button class="contact-submit" onclick="submitContact()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        Send Message
+      </button>
+      <div class="contact-success" id="contactSuccess">
+        <div style="font-size:2.5rem;margin-bottom:.75rem">✅</div>
+        <h4>Message Sent!</h4>
+        <p>Thanks for reaching out. We'll get back to you within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-brand-logo">PDF<em>ly</em></div><p>Free, fast and private PDF tools. No signup required. Files deleted immediately after processing.</p></div>
+      <div class="footer-col"><div class="footer-col-head">Organize</div><ul><li><a href="merge-pdf.html">Merge PDF</a></li><li><a href="split-pdf.html">Split PDF</a></li><li><a href="compress-pdf.html">Compress PDF</a></li><li><a href="rotate-pdf.html">Rotate PDF</a></li><li><a href="watermark-pdf.html">Watermark PDF</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-head">Convert</div><ul><li><a href="pdf-to-word.html">PDF to Word</a></li><li><a href="pdf-to-excel.html">PDF to Excel</a></li><li><a href="pdf-to-jpg.html">PDF to JPG</a></li><li><a href="jpg-to-pdf.html">Image to PDF</a></li><li><a href="unlock-pdf.html">Unlock PDF</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-head">Company</div><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="about.html#privacy">Privacy Policy</a></li><li><a href="about.html#terms">Terms of Service</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+    </div>
+    <hr class="footer-hr">
+    <div class="footer-bottom">
+      <span>© 2026 PDFly. All rights reserved.</span>
+      <div class="footer-trust"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Files deleted after processing</div>
+      <div class="footer-bottom-links"><a href="about.html#privacy">Privacy</a><a href="about.html#terms">Terms</a><a href="contact.html">Contact</a></div>
+    </div>
+  </div>
+</footer>
+<script src="config.js"></script><script src="shared.js"></script>
+<script>
+function submitContact(){
+  const fname=document.getElementById("cf-fname").value.trim();
+  const email=document.getElementById("cf-email").value.trim();
+  const msg=document.getElementById("cf-message").value.trim();
+  if(!fname||!email||!msg){alert("Please fill in your name, email and message.");return;}
+  if(!/\S+@\S+\.\S+/.test(email)){alert("Please enter a valid email address.");return;}
+  document.getElementById("contactSuccess").classList.add("show");
+  document.querySelector(".contact-submit").disabled=true;
+  document.querySelector(".contact-submit").style.opacity=".5";
+}
+</script>
+</body>
+</html>
